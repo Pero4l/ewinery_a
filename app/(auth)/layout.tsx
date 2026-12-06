@@ -1,3 +1,4 @@
+import Link from "next/link";
 import { Wine, ShieldCheck, BarChart3, Package } from "lucide-react";
 
 const highlights = [
@@ -80,6 +81,11 @@ export default function AuthLayout({
           <div className="[&_[data-slot=card]]:shadow-xl [&_[data-slot=card]]:shadow-gold-900/5 [&_[data-slot=card]]:ring-border [&_[data-slot=card-title]]:font-display [&_[data-slot=card-title]]:text-2xl [&_[data-slot=card-title]]:font-semibold [&_[data-slot=card-header]]:pt-2 [&_[data-slot=card-footer]]:bg-transparent [&_[data-slot=card-footer]]:border-t-0 [&_input]:h-10 [&_button[type=submit]]:h-10 [&_button[type=submit]]:font-semibold">
             {children}
           </div>
+          <p className="mt-6 text-center text-xs text-muted-foreground">
+            <Link href="/privacy-policy" className="hover:text-foreground hover:underline">
+              Privacy Policy
+            </Link>
+          </p>
         </div>
       </main>
     </div>
