@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 
-// TODO: replace with the real support address before submitting to the Play Store.
+
 const CONTACT_EMAIL = "ewinerystore@gmail.com";
 const LAST_UPDATED = "December 6, 2026";
 
@@ -173,8 +173,9 @@ export default function PrivacyPolicyPage() {
           </p>
           <ul>
             <li>
-              <strong>Payment processors</strong> — to take payment for your
-              order securely.
+              <strong>Paystack (payment processor)</strong> — your email
+              address, order amount and order reference, so your payment can be
+              processed securely.
             </li>
             <li>
               <strong>Delivery partners and couriers</strong> — your name, phone
@@ -197,10 +198,30 @@ export default function PrivacyPolicyPage() {
 
         <Section id="payments" title="5. Payments">
           <p>
-            Card and bank payments are handled entirely by our third-party
-            payment processor on their secure systems. Their use of your
-            payment details is governed by their own privacy policy. We receive
-            only the result of the payment and a transaction reference.
+            Payments are processed by{" "}
+            <a
+              href="https://paystack.com"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="text-gold-700 underline underline-offset-2"
+            >
+              Paystack
+            </a>
+            , a PCI DSS–compliant payment provider. When you pay, your card,
+            bank or transfer details are entered directly on Paystack&apos;s
+            secure checkout and are never sent to or stored by eWinery. We
+            receive only the payment status, amount, payment method and a
+            transaction reference. Paystack&apos;s handling of your data is
+            governed by the{" "}
+            <a
+              href="https://paystack.com/privacy"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="text-gold-700 underline underline-offset-2"
+            >
+              Paystack Privacy Policy
+            </a>
+            .
           </p>
         </Section>
 
