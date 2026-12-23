@@ -274,6 +274,14 @@ export default function PrivacyPolicyPage() {
             &quot;Account deletion request&quot;. We will delete your account and
             associated personal data within 30 days, except records we must keep
             by law (such as invoices), which are retained only for that purpose.
+            See our{" "}
+            <a
+              href="/delete-account"
+              className="text-gold-700 underline underline-offset-2"
+            >
+              Delete account
+            </a>{" "}
+            page for the full steps and details.
           </p>
         </Section>
 

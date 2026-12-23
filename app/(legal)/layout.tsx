@@ -29,9 +29,14 @@ export default function LegalLayout({
       <footer className="border-t">
         <div className="mx-auto flex max-w-4xl flex-col gap-2 px-6 py-6 text-sm text-muted-foreground sm:flex-row sm:items-center sm:justify-between">
           <p>© {new Date().getFullYear()} eWinery. All rights reserved.</p>
-          <Link href="/privacy-policy" className="hover:text-foreground">
-            Privacy Policy
-          </Link>
+          <div className="flex items-center gap-4">
+            <Link href="/privacy-policy" className="hover:text-foreground">
+              Privacy Policy
+            </Link>
+            <Link href="/delete-account" className="hover:text-foreground">
+              Delete account
+            </Link>
+          </div>
         </div>
       </footer>
     </div>
